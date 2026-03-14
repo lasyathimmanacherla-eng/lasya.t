@@ -1,0 +1,45 @@
+# Node dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Next.js specific files
+.env*.local
+
+# Python virtual environment
+provenv/
+venv/
+env/
+.venv/
+
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env.bak/
+venv.bak/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+fixmycity.db
+
+# Uploads
+server/uploads/
+uploads/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
